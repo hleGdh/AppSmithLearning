@@ -8,7 +8,7 @@ export default {
 
 	// Your list using the helper
 	tiles: [
-		{ name: "Beam Deflection", visible: false, tags: ["ANF", "Reactor"] },
+		{ name: "Beam Deflection", visible: true, tags: ["ANF", "Reactor"] },
 		{ name: "Torsion", visible: true, tags: ["ANF"] }
 	],
 

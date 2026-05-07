@@ -9,7 +9,7 @@
     "variables": [
       {
         "name": "tiles",
-        "value": "[{\n  name: \"Beam Deflection\",\n  visible: false,\n  tags: [\"ANF\", \"Reactor\"]\n}, {\n  name: \"Torsion\",\n  visible: true,\n  tags: [\"ANF\"]\n}]"
+        "value": "[{\n  name: \"Beam Deflection\",\n  visible: true,\n  tags: [\"ANF\", \"Reactor\"]\n}, {\n  name: \"Torsion\",\n  visible: true,\n  tags: [\"ANF\"]\n}]"
       }
     ]
   }
