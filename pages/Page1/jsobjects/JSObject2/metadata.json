@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "69fab96fa7b34955f575abbc_cb7b01d3-240a-4d6e-abff-106310549e7b",
+  "id": "Page1_JSObject2",
+  "unpublishedCollection": {
+    "name": "JSObject2",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "Force",
+        "value": "0"
+      }
+    ]
+  }
+}

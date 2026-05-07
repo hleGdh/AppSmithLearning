@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "69fab96fa7b34955f575abbc_642cd2bb-0310-45cc-9bb8-0641ba2ba942",
+  "id": "Page1_DashboardTileControl",
+  "unpublishedCollection": {
+    "name": "DashboardTileControl",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "tiles",
+        "value": "[{\n  name: \"Beam Deflection\",\n  visible: false,\n  tags: [\"ANF\", \"Reactor\"]\n}, {\n  name: \"Torsion\",\n  visible: true,\n  tags: [\"ANF\"]\n}]"
+      }
+    ]
+  }
+}
